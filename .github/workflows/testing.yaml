@@ -41,7 +41,7 @@ jobs:
       - name: Test website with UVX mode
         id: test-uvx
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/http-api-tool-docker@038710b28ad29a8a44f8e2c008b871fb60584605  # v1.1.10
+        uses: lfreleng-actions/http-api-tool-docker@dfef1fd6044a15da06c41ee29cefd8366fdc08eb  # v1.1.11
         with:
           deploy: uvx
           url: ${{ inputs.url || 'https://linuxfoundation.org' }}
@@ -87,7 +87,7 @@ jobs:
       - name: Test website with Docker mode
         id: test-docker
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/http-api-tool-docker@038710b28ad29a8a44f8e2c008b871fb60584605  # v1.1.10
+        uses: lfreleng-actions/http-api-tool-docker@dfef1fd6044a15da06c41ee29cefd8366fdc08eb  # v1.1.11
         with:
           deploy: docker
           url: ${{ inputs.url || 'https://linuxfoundation.org' }}
